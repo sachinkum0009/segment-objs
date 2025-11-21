@@ -12,5 +12,8 @@
       ]
     }
   },
-  "postCreateCommand": "cargo install --locked cargo-edit cargo-watch"
+  "postCreateCommand": "cargo install --locked cargo-edit cargo-watch",
+  "mounts": [
+    "source=${localEnv:HOME}/.ssh,target=/home/vscode/.ssh,type=bind,consistency=cached"
+  ]
 }
